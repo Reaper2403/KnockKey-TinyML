@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#fff"/>
+  <style>.t{font-family:Arial,sans-serif;fill:#172033}.h{font-size:42px;font-weight:700}.k{font-size:21px;font-weight:700}.n{font-size:38px;font-weight:700}.b{font-size:18px}.s{font-size:15px;fill:#58647a}.card{fill:#fff;stroke:#d9e0e9;stroke-width:2}.soft{fill:#eef5f7}</style>
+  <text x="72" y="74" class="t h">Edge deployment: full-integer inference in 0.2 ms</text>
+  <text x="72" y="108" class="t s">Measured on Arduino Nano 33 BLE Sense (nRF52840), not estimated on the host</text>
+
+  <rect x="72" y="155" width="1456" height="170" rx="8" fill="#172033"/>
+  <text x="120" y="205" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#b9c6d8">MODEL ARCHITECTURE</text>
+  <rect x="120" y="235" width="240" height="58" rx="6" fill="#147d92"/><text x="240" y="271" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">IMU peak history</text>
+  <text x="392" y="270" font-family="Arial,sans-serif" font-size="26" fill="#fff">→</text>
+  <rect x="430" y="235" width="260" height="58" rx="6" fill="#387f9b"/><text x="560" y="260" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#fff">24 timing + impact</text><text x="560" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#fff">features</text>
+  <text x="720" y="270" font-family="Arial,sans-serif" font-size="26" fill="#fff">→</text>
+  <rect x="760" y="235" width="300" height="58" rx="6" fill="#725b93"/><text x="910" y="260" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#fff">Softmax regression</text><text x="910" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#fff">24 × 5 = 120 INT8 weights</text>
+  <text x="1090" y="270" font-family="Arial,sans-serif" font-size="26" fill="#fff">→</text>
+  <rect x="1130" y="235" width="330" height="58" rx="6" fill="#d08d00"/><text x="1295" y="260" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#fff">5 local actions</text><text x="1295" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#fff">jump • dash • shield • power • reject</text>
+
+  <rect x="72" y="365" width="340" height="202" rx="8" class="card"/>
+  <text x="105" y="411" class="t k">Inference latency</text><text x="105" y="467" class="t n">204 µs</text><text x="105" y="500" class="t b">median</text><text x="105" y="535" class="t s">233 µs p95 • 40 on-board runs</text>
+  <rect x="444" y="365" width="340" height="202" rx="8" class="card"/>
+  <text x="477" y="411" class="t k">Compute</text><text x="477" y="467" class="t n">120</text><text x="477" y="500" class="t b">integer MACs / inference</text><text x="477" y="535" class="t s">No FFT • no TensorFlow runtime required</text>
+  <rect x="816" y="365" width="340" height="202" rx="8" class="card"/>
+  <text x="849" y="411" class="t k">Model constants</text><text x="849" y="467" class="t n">≈340 B</text><text x="849" y="500" class="t b">numeric parameters</text><text x="849" y="535" class="t s">120 INT8 weights • 5 INT32 biases</text>
+  <rect x="1188" y="365" width="340" height="202" rx="8" class="card"/>
+  <text x="1221" y="411" class="t k">Full firmware build</text><text x="1221" y="467" class="t n">99,064 B</text><text x="1221" y="500" class="t b">flash • 46,440 B RAM</text><text x="1221" y="535" class="t s">10% flash • 17% global RAM</text>
+
+  <rect x="72" y="605" width="700" height="180" rx="8" class="soft"/>
+  <text x="105" y="650" class="t k">Full integer quantization</text>
+  <text x="105" y="692" class="t b">Inputs: INT8, scale = 0.015625</text>
+  <text x="105" y="728" class="t b">Weights: INT8, scale = 0.04709115</text>
+  <text x="105" y="764" class="t b">Bias: INT32 • held-out accuracy retained at 100%</text>
+  <rect x="804" y="605" width="724" height="180" rx="8" fill="#fff3d8"/>
+  <text x="837" y="650" class="t k">Where latency actually comes from</text>
+  <text x="837" y="696" class="t n">0.204 ms model</text>
+  <text x="837" y="738" class="t b">vs 300 ms state-aware decision delay for 3-tap gestures</text>
+  <text x="837" y="770" class="t s">The temporal observation gate dominates; inference is effectively free.</text>
+  <text x="72" y="842" class="t s">Local inference keeps control responsive, offline and private while the desktop receives only classified actions.</text>
+</svg>

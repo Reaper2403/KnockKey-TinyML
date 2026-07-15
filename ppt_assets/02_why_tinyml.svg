@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#fff"/>
+  <style>.t{font-family:Arial,sans-serif;fill:#172033}.h{font-size:42px;font-weight:700}.k{font-size:22px;font-weight:700}.b{font-size:18px}.s{font-size:15px;fill:#58647a}.card{fill:#fff;stroke:#d9e0e9;stroke-width:2}.bar1{fill:#aeb8c7}.bar2{fill:#f3b33d}.bar3{fill:#4aa9a2}.bar4{fill:#147d92}</style>
+  <text x="72" y="74" class="t h">Why TinyML? Rhythm recognition, not knock counting</text>
+  <text x="72" y="108" class="t s">The difficult classes share the same tap count; information lies in ordered timing, force and context.</text>
+  <rect x="72" y="155" width="500" height="570" rx="8" class="card"/>
+  <text x="105" y="204" class="t k">Same count, different command</text>
+  <line x1="125" y1="300" x2="515" y2="300" stroke="#ccd3de" stroke-width="3"/>
+  <text x="105" y="266" class="t b">2 taps</text><circle cx="240" cy="300" r="15" fill="#147d92"/><circle cx="305" cy="300" r="15" fill="#147d92"/><text x="345" y="307" class="t b">JUMP: quick pair</text>
+  <line x1="125" y1="410" x2="515" y2="410" stroke="#ccd3de" stroke-width="3"/>
+  <text x="105" y="376" class="t b">2 taps</text><circle cx="240" cy="410" r="15" fill="#147d92"/><circle cx="395" cy="410" r="15" fill="#147d92"/><text x="425" y="417" class="t b">DASH</text>
+  <line x1="125" y1="520" x2="515" y2="520" stroke="#ccd3de" stroke-width="3"/>
+  <text x="105" y="486" class="t b">3 taps</text><circle cx="230" cy="520" r="15" fill="#ffb000"/><circle cx="305" cy="520" r="15" fill="#ffb000"/><circle cx="380" cy="520" r="15" fill="#ffb000"/><text x="410" y="527" class="t b">SHIELD</text>
+  <line x1="125" y1="630" x2="515" y2="630" stroke="#ccd3de" stroke-width="3"/>
+  <text x="105" y="596" class="t b">3 taps</text><circle cx="230" cy="630" r="15" fill="#ffb000"/><circle cx="360" cy="630" r="15" fill="#ffb000"/><circle cx="415" cy="630" r="15" fill="#ffb000"/><text x="445" y="637" class="t b">POWER</text>
+
+  <rect x="610" y="155" width="918" height="570" rx="8" class="card"/>
+  <text x="645" y="204" class="t k">Noisy joined stream • 1,080 labeled actions</text>
+  <text x="645" y="238" class="t s">Exact deployed INT8 arithmetic compared with increasingly informed baselines</text>
+  <text x="645" y="307" class="t b">Count-only oracle</text><rect x="860" y="278" width="332" height="42" rx="4" class="bar1"/><text x="1210" y="307" class="t k">52.9%</text>
+  <text x="645" y="387" class="t b">Basic timing rules</text><rect x="860" y="358" width="420" height="42" rx="4" class="bar2"/><text x="1298" y="387" class="t k">66.9%</text>
+  <text x="645" y="467" class="t b">Filtered rules</text><rect x="860" y="438" width="530" height="42" rx="4" class="bar3"/><text x="1408" y="467" class="t k">84.4%</text>
+  <text x="645" y="547" class="t b">Deployed INT8 model</text><rect x="860" y="518" width="555" height="42" rx="4" class="bar4"/><text x="1433" y="547" class="t k">88.3%</text>
+  <line x1="860" y1="590" x2="1480" y2="590" stroke="#c8d0dc" stroke-width="2"/>
+  <text x="860" y="621" class="t s">0%</text><text x="1160" y="621" class="t s">50%</text><text x="1450" y="621" class="t s">100%</text>
+  <rect x="645" y="652" width="800" height="46" rx="6" fill="#e8f4f3"/>
+  <text x="1045" y="682" text-anchor="middle" class="t b">Shield vs power: model 93.8% • filtered rules 91.7%</text>
+  <rect x="72" y="760" width="1456" height="76" rx="8" fill="#172033"/>
+  <text x="800" y="793" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">TinyML earns its place under force, timing and detector variation</text>
+  <text x="800" y="821" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#dce3ed">Signal processing detects candidate impacts; the learned model classifies the temporal gesture locally.</text>
+</svg>

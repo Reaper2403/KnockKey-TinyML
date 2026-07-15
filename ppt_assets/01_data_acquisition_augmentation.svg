@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <style>
+    .t{font-family:Arial,sans-serif;fill:#172033}.h{font-size:42px;font-weight:700}.k{font-size:20px;font-weight:700}.b{font-size:18px}.s{font-size:15px;fill:#536079}.n{font-size:32px;font-weight:700}.line{stroke:#bcc5d4;stroke-width:3}.tap{fill:#147d92}.accent{fill:#ffb000}.soft{fill:#eef5f7}.card{fill:#fff;stroke:#d9e0e9;stroke-width:2}
+  </style>
+  <text x="72" y="74" class="t h">Data acquisition + training-only augmentation</text>
+  <text x="72" y="108" class="t s">From guided human rhythms to deployment-parity features</text>
+
+  <rect x="72" y="150" width="420" height="620" rx="8" class="card"/>
+  <text x="105" y="202" class="t k">1  Guided capture at 100 Hz</text>
+  <text x="105" y="236" class="t s">Arduino Nano 33 BLE Sense • accelerometer + gyroscope</text>
+  <text x="105" y="290" class="t b">JUMP  • •</text><circle cx="330" cy="284" r="12" class="tap"/><circle cx="390" cy="284" r="12" class="tap"/>
+  <text x="105" y="350" class="t b">DASH  •     •</text><circle cx="330" cy="344" r="12" class="tap"/><circle cx="430" cy="344" r="12" class="tap"/>
+  <text x="105" y="410" class="t b">SHIELD  • • •</text><circle cx="330" cy="404" r="12" class="tap"/><circle cx="380" cy="404" r="12" class="tap"/><circle cx="430" cy="404" r="12" class="tap"/>
+  <text x="105" y="470" class="t b">POWER  •     • •</text><circle cx="330" cy="464" r="12" class="tap"/><circle cx="415" cy="464" r="12" class="tap"/><circle cx="455" cy="464" r="12" class="tap"/>
+  <text x="105" y="530" class="t b">REJECT  irregular / movement</text>
+  <rect x="105" y="574" width="350" height="122" rx="6" class="soft"/>
+  <text x="128" y="616" class="t n">423</text><text x="223" y="615" class="t b">raw clips recorded</text>
+  <text x="128" y="654" class="t n">269</text><text x="223" y="653" class="t b">usable after forgiving QC</text>
+  <text x="128" y="681" class="t s">Natural force and timing variation retained</text>
+
+  <path d="M512 455 H570" class="line"/><path d="M558 443 L575 455 L558 467" fill="none" class="line"/>
+  <rect x="590" y="150" width="420" height="620" rx="8" class="card"/>
+  <text x="623" y="202" class="t k">2  Split first, then augment</text>
+  <text x="623" y="236" class="t s">Source-file split • seed 42 • no test leakage</text>
+  <rect x="623" y="276" width="354" height="76" rx="6" fill="#e7f3ee"/>
+  <text x="647" y="309" class="t k">Training sources</text><text x="647" y="335" class="t s">timing jitter • impact gain • impact variation</text>
+  <rect x="623" y="369" width="354" height="76" rx="6" fill="#fff3d8"/>
+  <text x="647" y="402" class="t k">Temporal augmentation</text><text x="647" y="428" class="t s">within-class gap ranges, not arbitrary warping</text>
+  <rect x="623" y="462" width="354" height="76" rx="6" fill="#f3ebf8"/>
+  <text x="647" y="495" class="t k">Gameplay noise</text><text x="647" y="521" class="t s">occasional nuisance peaks + detector artifacts</text>
+  <rect x="623" y="574" width="354" height="122" rx="6" class="soft"/>
+  <text x="647" y="616" class="t n">5,225</text><text x="770" y="615" class="t b">training rows</text>
+  <text x="647" y="654" class="t n">54</text><text x="715" y="653" class="t b">real clips held out</text>
+  <text x="647" y="681" class="t s">Augmentation never touches held-out sources</text>
+
+  <path d="M1030 455 H1088" class="line"/><path d="M1076 443 L1093 455 L1076 467" fill="none" class="line"/>
+  <rect x="1108" y="150" width="420" height="620" rx="8" class="card"/>
+  <text x="1141" y="202" class="t k">3  Match the deployed pipeline</text>
+  <text x="1141" y="236" class="t s">Same state-aware feature code on host and device</text>
+  <rect x="1141" y="276" width="354" height="92" rx="6" class="soft"/>
+  <text x="1165" y="313" class="t n">24</text><text x="1223" y="312" class="t b">ordered temporal + impact features</text>
+  <text x="1165" y="344" class="t s">event count • event times • gaps • peak statistics</text>
+  <line x1="1165" y1="423" x2="1470" y2="423" stroke="#b7c0cf" stroke-width="3"/>
+  <circle cx="1200" cy="423" r="12" class="tap"/><circle cx="1320" cy="423" r="12" class="tap"/><circle cx="1375" cy="423" r="12" class="tap"/>
+  <text x="1181" y="465" class="t s">long gap</text><text x="1326" y="465" class="t s">short gap</text>
+  <text x="1141" y="530" class="t k">Provenance preserved</text>
+  <text x="1141" y="562" class="t b">Legacy dash → canonical jump</text>
+  <text x="1141" y="592" class="t b">Legacy jump → canonical dash</text>
+  <text x="1141" y="622" class="t s">Raw files remain unchanged; mapping is explicit in code.</text>
+  <rect x="1141" y="660" width="354" height="52" rx="6" fill="#172033"/>
+  <text x="1318" y="693" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">Reproducible end to end</text>
+  <text x="72" y="840" class="t s">Quality checks rejected missing or implausible rhythms, but deliberately retained normal human variability.</text>
+</svg>
