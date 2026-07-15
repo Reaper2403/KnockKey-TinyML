@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <style>
+    .t{font-family:Arial,sans-serif;fill:#172033}.h{font-size:44px;font-weight:700}.sub{font-size:17px;fill:#59667b}.k{font-size:22px;font-weight:700}.b{font-size:18px}.s{font-size:15px;fill:#59667b}.card{fill:#fff;stroke:#d8e0ea;stroke-width:2}.arrow{stroke:#aeb9c9;stroke-width:4;fill:none}.tap{fill:#15849a}.game{fill:#fff7df}.edge{fill:#edf6f5}
+  </style>
+  <text x="72" y="75" class="t h">KnockKey: a TinyML game controller built into the table</text>
+  <text x="72" y="111" class="t sub">Finger rhythms become responsive game actions through local, full-integer inference</text>
+
+  <!-- Human input -->
+  <rect x="72" y="180" width="300" height="500" rx="8" class="card"/>
+  <text x="105" y="228" class="t k">1  Tap a command</text>
+  <text x="105" y="258" class="t s">Same tap count, different rhythm</text>
+  <text x="105" y="323" class="t b">JUMP</text><circle cx="230" cy="316" r="12" class="tap"/><circle cx="280" cy="316" r="12" class="tap"/>
+  <text x="105" y="393" class="t b">DASH</text><circle cx="230" cy="386" r="12" class="tap"/><circle cx="315" cy="386" r="12" class="tap"/>
+  <text x="105" y="463" class="t b">SHIELD</text><circle cx="220" cy="456" r="12" fill="#ffb000"/><circle cx="265" cy="456" r="12" fill="#ffb000"/><circle cx="310" cy="456" r="12" fill="#ffb000"/>
+  <text x="105" y="533" class="t b">POWER</text><circle cx="220" cy="526" r="12" fill="#ffb000"/><circle cx="285" cy="526" r="12" fill="#ffb000"/><circle cx="325" cy="526" r="12" fill="#ffb000"/>
+  <line x1="105" y1="584" x2="339" y2="584" stroke="#d8e0ea" stroke-width="2"/>
+  <text x="105" y="620" class="t s">Natural variation in timing</text>
+  <text x="105" y="646" class="t s">and finger force is expected.</text>
+
+  <path d="M390 430 H454" class="arrow"/><path d="M440 416 L458 430 L440 444" class="arrow"/>
+
+  <!-- Edge device -->
+  <rect x="478" y="150" width="650" height="560" rx="10" fill="#172033"/>
+  <text x="515" y="202" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#b9c6d8">ON THE ARDUINO NANO 33 BLE SENSE</text>
+  <rect x="515" y="238" width="576" height="95" rx="7" fill="#15849a"/>
+  <text x="543" y="275" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">IMU senses table vibration</text>
+  <text x="543" y="305" font-family="Arial,sans-serif" font-size="16" fill="#e9f7f8">Accelerometer + gyroscope sampled at 100 Hz</text>
+  <path d="M803 342 V378" stroke="#aeb9c9" stroke-width="4"/><path d="M791 366 L803 382 L815 366" fill="none" stroke="#aeb9c9" stroke-width="4"/>
+  <rect x="515" y="390" width="576" height="95" rx="7" fill="#3e899f"/>
+  <text x="543" y="427" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">Build a temporal gesture signature</text>
+  <text x="543" y="457" font-family="Arial,sans-serif" font-size="16" fill="#eef8fb">24 ordered features: event times, gaps and impact strength</text>
+  <path d="M803 494 V530" stroke="#aeb9c9" stroke-width="4"/><path d="M791 518 L803 534 L815 518" fill="none" stroke="#aeb9c9" stroke-width="4"/>
+  <rect x="515" y="542" width="576" height="112" rx="7" fill="#735e94"/>
+  <text x="543" y="579" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">Classify locally with full INT8 TinyML</text>
+  <text x="543" y="609" font-family="Arial,sans-serif" font-size="16" fill="#f4effa">120 integer MACs • 204 µs median inference</text>
+  <text x="543" y="635" font-family="Arial,sans-serif" font-size="16" fill="#f4effa">Raw IMU data never leaves the board</text>
+  <rect x="824" y="174" width="267" height="42" rx="5" fill="#ffb000"/>
+  <text x="957" y="201" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#172033">EDGE INTELLIGENCE</text>
+
+  <path d="M1148 430 H1212" class="arrow"/><path d="M1198 416 L1216 430 L1198 444" class="arrow"/>
+  <text x="1182" y="405" text-anchor="middle" class="t s">USB serial</text>
+
+  <!-- Game -->
+  <rect x="1236" y="180" width="292" height="500" rx="8" class="card"/>
+  <text x="1269" y="228" class="t k">2  Control the game</text>
+  <text x="1269" y="258" class="t s">Only the classified action is sent</text>
+  <rect x="1269" y="294" width="226" height="262" rx="6" class="game"/>
+  <line x1="1288" y1="505" x2="1476" y2="505" stroke="#71805c" stroke-width="8"/>
+  <rect x="1312" y="449" width="32" height="53" rx="4" fill="#15849a"/>
+  <circle cx="1328" cy="438" r="16" fill="#172033"/>
+  <rect x="1414" y="462" width="44" height="40" rx="5" fill="#c85445"/>
+  <circle cx="1424" cy="475" r="4" fill="#fff"/><circle cx="1448" cy="475" r="4" fill="#fff"/>
+  <circle cx="1374" cy="404" r="12" fill="#ffb000"/>
+  <path d="M1354 468 Q1380 415 1406 468" fill="none" stroke="#735e94" stroke-width="8"/>
+  <text x="1382" y="584" text-anchor="middle" class="t b">jump • dash</text>
+  <text x="1382" y="614" text-anchor="middle" class="t b">shield • power</text>
+  <text x="1382" y="646" text-anchor="middle" class="t s">Enemies, pits, coins and health</text>
+
+  <rect x="72" y="754" width="1456" height="86" rx="8" class="edge"/>
+  <text x="800" y="790" text-anchor="middle" class="t k">Signal processing detects impacts. TinyML understands the rhythm. The game applies the action.</text>
+  <text x="800" y="819" text-anchor="middle" class="t s">Offline • private • reproducible • responsive enough for live play</text>
+</svg>
