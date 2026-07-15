@@ -1,9 +1,15 @@
+
+
+
+
 # KnockKey TinyML Game Controller
 
 KnockKey is an edge-ML temporal gesture controller for an Arduino Nano 33 BLE
 Sense. Finger taps on a table become jump, dash, shield and power actions in a
 desktop platform game. The project began as a knock-count unlocker, then moved
 to same-count temporal gestures because counting alone does not justify ML.
+
+https://github.com/user-attachments/assets/e258fd48-16e8-48c1-9920-6e3a47a04650
 
 ## Why TinyML?
 
