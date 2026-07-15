@@ -1,0 +1,1 @@
+"""KnockKey desktop game."""

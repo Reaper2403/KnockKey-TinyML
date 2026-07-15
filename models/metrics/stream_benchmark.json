@@ -1,0 +1,299 @@
+{
+  "labels": [
+    "jump",
+    "dash",
+    "shield",
+    "power",
+    "reject"
+  ],
+  "held_out_real_clips": 54,
+  "baseline": "basic fixed-gap rules plus a stronger score-filtered fixed-gap variant; no learned parameters",
+  "model": "24-feature softmax classifier using exact Arduino full-integer inference",
+  "clean_held_out": {
+    "stream_actions": 54,
+    "stream_duration_s": 140.9,
+    "int8_model_accuracy": 1.0,
+    "rule_accuracy": 1.0,
+    "filtered_rule_accuracy": 1.0,
+    "count_only_oracle_accuracy": 0.6296296296296297,
+    "int8_model_per_class": {
+      "jump": 1.0,
+      "dash": 1.0,
+      "shield": 1.0,
+      "power": 1.0,
+      "reject": 1.0
+    },
+    "rule_per_class": {
+      "jump": 1.0,
+      "dash": 1.0,
+      "shield": 1.0,
+      "power": 1.0,
+      "reject": 1.0
+    },
+    "filtered_rule_per_class": {
+      "jump": 1.0,
+      "dash": 1.0,
+      "shield": 1.0,
+      "power": 1.0,
+      "reject": 1.0
+    },
+    "int8_model_confusion": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        13,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    ],
+    "rule_confusion": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        13,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    ],
+    "filtered_rule_confusion": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        13,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    ],
+    "shield_power_model_accuracy": 1.0,
+    "shield_power_rule_accuracy": 1.0,
+    "shield_power_filtered_rule_accuracy": 1.0
+  },
+  "noisy_joined_stream": {
+    "stream_actions": 1080,
+    "stream_duration_s": 1817.3,
+    "int8_model_accuracy": 0.8833333333333333,
+    "rule_accuracy": 0.6694444444444444,
+    "filtered_rule_accuracy": 0.8444444444444444,
+    "count_only_oracle_accuracy": 0.5287037037037037,
+    "int8_model_per_class": {
+      "jump": 0.9208333333333333,
+      "dash": 0.8458333333333333,
+      "shield": 0.8875,
+      "power": 0.9692307692307692,
+      "reject": 0.7555555555555555
+    },
+    "rule_per_class": {
+      "jump": 0.6,
+      "dash": 0.7291666666666666,
+      "shield": 0.6625,
+      "power": 0.5846153846153846,
+      "reject": 0.8111111111111111
+    },
+    "filtered_rule_per_class": {
+      "jump": 0.7166666666666667,
+      "dash": 0.825,
+      "shield": 0.95,
+      "power": 0.8961538461538462,
+      "reject": 0.8722222222222222
+    },
+    "int8_model_confusion": [
+      [
+        221,
+        0,
+        9,
+        3,
+        7
+      ],
+      [
+        4,
+        203,
+        4,
+        25,
+        4
+      ],
+      [
+        3,
+        0,
+        142,
+        15,
+        0
+      ],
+      [
+        1,
+        5,
+        2,
+        252,
+        0
+      ],
+      [
+        44,
+        0,
+        0,
+        0,
+        136
+      ]
+    ],
+    "rule_confusion": [
+      [
+        144,
+        0,
+        16,
+        0,
+        80
+      ],
+      [
+        1,
+        175,
+        1,
+        21,
+        42
+      ],
+      [
+        1,
+        0,
+        106,
+        0,
+        53
+      ],
+      [
+        1,
+        3,
+        0,
+        152,
+        104
+      ],
+      [
+        34,
+        0,
+        0,
+        0,
+        146
+      ]
+    ],
+    "filtered_rule_confusion": [
+      [
+        172,
+        0,
+        9,
+        0,
+        59
+      ],
+      [
+        1,
+        198,
+        2,
+        16,
+        23
+      ],
+      [
+        1,
+        2,
+        152,
+        2,
+        3
+      ],
+      [
+        3,
+        12,
+        0,
+        233,
+        12
+      ],
+      [
+        23,
+        0,
+        0,
+        0,
+        157
+      ]
+    ],
+    "shield_power_model_accuracy": 0.9380952380952381,
+    "shield_power_rule_accuracy": 0.6142857142857143,
+    "shield_power_filtered_rule_accuracy": 0.9166666666666666
+  },
+  "noise": "tempo and gap jitter, amplitude/gain changes, nuisance peaks, weak background impacts, and 3.5% missed peaks"
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project or dataset, please cite it as follows."
+title: "KnockKey: TinyML Temporal Tap Gestures for Game Control"
+type: software
+authors:
+  - family-names: Chatterjee
+    given-names: Ashutosh
+year: 2026
+license: MIT
+version: 1.0.0

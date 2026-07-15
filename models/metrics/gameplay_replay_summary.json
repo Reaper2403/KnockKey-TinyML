@@ -1,0 +1,272 @@
+{
+  "sessions": [
+    "knock_game_20260715_174554.jsonl",
+    "knock_game_20260715_175023.jsonl",
+    "knock_game_20260715_175326.jsonl",
+    "knock_game_20260715_175914.jsonl",
+    "knock_game_20260715_181802.jsonl"
+  ],
+  "live_sequences": 336,
+  "tap_count_to_model_outputs": {
+    "1": {
+      "reject": 34
+    },
+    "2": {
+      "jump": 202,
+      "dash": 28
+    },
+    "3": {
+      "power": 14,
+      "shield": 38,
+      "jump": 19
+    },
+    "4": {
+      "shield": 1
+    }
+  },
+  "best_possible_one_label_per_count_agreement": 0.8184523809523809,
+  "basic_rule_agreement_with_int8": 0.9047619047619048,
+  "filtered_rule_agreement_with_int8": 0.8839285714285714,
+  "three_tap_sequences": 71,
+  "three_tap_model_outputs": {
+    "power": 14,
+    "shield": 38,
+    "jump": 19
+  },
+  "full_meter_power_candidates": [
+    {
+      "session": "knock_game_20260715_174554.jsonl",
+      "elapsed_s": 122.4492,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "267/208",
+      "int8_model": "shield",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "shield"
+    },
+    {
+      "session": "knock_game_20260715_174554.jsonl",
+      "elapsed_s": 129.0759,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "573/207",
+      "int8_model": "power",
+      "basic_timing_rule": "reject",
+      "filtered_timing_rule": "reject",
+      "logged_model": "jump"
+    },
+    {
+      "session": "knock_game_20260715_174554.jsonl",
+      "elapsed_s": 130.8884,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "514/217",
+      "int8_model": "power",
+      "basic_timing_rule": "reject",
+      "filtered_timing_rule": "reject",
+      "logged_model": "shield"
+    },
+    {
+      "session": "knock_game_20260715_174554.jsonl",
+      "elapsed_s": 135.9226,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "238/197",
+      "int8_model": "jump",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "dash"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 31.8181,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "346/326",
+      "int8_model": "shield",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "shield"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 71.4694,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "366/336",
+      "int8_model": "shield",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "shield"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 80.0127,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "306/148",
+      "int8_model": "jump",
+      "basic_timing_rule": "reject",
+      "filtered_timing_rule": "reject",
+      "logged_model": "dash"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 82.2421,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "554/207",
+      "int8_model": "power",
+      "basic_timing_rule": "reject",
+      "filtered_timing_rule": "reject",
+      "logged_model": "power"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 145.9401,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "326/169",
+      "int8_model": "jump",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "dash"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 149.2312,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "326/168",
+      "int8_model": "jump",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "dash"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 151.3059,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "405/207",
+      "int8_model": "shield",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "shield"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 152.6988,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "445/188",
+      "int8_model": "power",
+      "basic_timing_rule": "reject",
+      "filtered_timing_rule": "reject",
+      "logged_model": "power"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 179.8695,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "366/178",
+      "int8_model": "jump",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "dash"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 181.449,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "296/188",
+      "int8_model": "jump",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "dash"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 184.3107,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "376/168",
+      "int8_model": "shield",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "shield"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 185.8316,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "396/168",
+      "int8_model": "shield",
+      "basic_timing_rule": "reject",
+      "filtered_timing_rule": "reject",
+      "logged_model": "shield"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 188.1665,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "988/316",
+      "int8_model": "power",
+      "basic_timing_rule": "power",
+      "filtered_timing_rule": "power",
+      "logged_model": "power"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 230.9096,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "455/197",
+      "int8_model": "power",
+      "basic_timing_rule": "reject",
+      "filtered_timing_rule": "reject",
+      "logged_model": "power"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 273.7223,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "257/207",
+      "int8_model": "jump",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "dash"
+    },
+    {
+      "session": "knock_game_20260715_175914.jsonl",
+      "elapsed_s": 276.3194,
+      "power_meter": 100,
+      "tap_count": 3,
+      "gaps_ms": "316/296",
+      "int8_model": "shield",
+      "basic_timing_rule": "shield",
+      "filtered_timing_rule": "shield",
+      "logged_model": "shield"
+    }
+  ],
+  "runtime": {
+    "sample_rate_hz": 100,
+    "features": 24,
+    "classes": 5,
+    "int8_weights": 120,
+    "int32_biases": 5,
+    "integer_macs_per_inference": 120,
+    "measured_inference_us_mean": 214.2,
+    "measured_inference_us_median": 204,
+    "measured_inference_us_p95": 233,
+    "measured_samples": 40,
+    "compiled_flash_bytes": 99064,
+    "compiled_global_ram_bytes": 46440
+  }
+}
