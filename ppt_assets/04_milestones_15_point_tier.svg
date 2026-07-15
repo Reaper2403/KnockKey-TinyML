@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#fff"/>
+  <style>.t{font-family:Arial,sans-serif;fill:#172033}.h{font-size:44px;font-weight:700}.sub{font-size:17px;fill:#59667b}.k{font-size:21px;font-weight:700}.b{font-size:17px}.s{font-size:14px;fill:#59667b}.n{font-size:38px;font-weight:700}.card{fill:#fff;stroke:#d8e0ea;stroke-width:2}</style>
+  <text x="72" y="75" class="t h">Milestones achieved: full 15-point tier</text>
+  <text x="72" y="109" class="t sub">A complete, evaluated and reproducible edge-ML system</text>
+
+  <rect x="72" y="150" width="1456" height="112" rx="8" fill="#172033"/>
+  <text x="112" y="183" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#b9c6d8">END-TO-END DELIVERY</text>
+  <g font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">
+    <text x="155" y="226">SENSE</text><text x="345" y="226">COLLECT + QC</text><text x="555" y="226">AUGMENT</text><text x="755" y="226">TRAIN</text><text x="945" y="226">QUANTIZE</text><text x="1150" y="226">DEPLOY</text><text x="1380" y="226">PLAY + LOG</text>
+  </g>
+  <g stroke="#ffb000" stroke-width="4" fill="none">
+    <path d="M220 220 H270"/><path d="M255 209 L270 220 L255 231"/><path d="M420 220 H475"/><path d="M460 209 L475 220 L460 231"/><path d="M630 220 H680"/><path d="M665 209 L680 220 L665 231"/><path d="M820 220 H870"/><path d="M855 209 L870 220 L855 231"/><path d="M1015 220 H1065"/><path d="M1050 209 L1065 220 L1050 231"/><path d="M1225 220 H1280"/><path d="M1265 209 L1280 220 L1265 231"/>
+  </g>
+
+  <rect x="72" y="302" width="340" height="178" rx="8" class="card"/>
+  <text x="105" y="344" class="t k">Original data</text><text x="105" y="397" class="t n">423</text><text x="205" y="396" class="t b">raw recordings</text><text x="105" y="435" class="t s">Immutable provenance</text><text x="105" y="459" class="t s">Explicit canonical label mapping</text>
+  <rect x="444" y="302" width="340" height="178" rx="8" class="card"/>
+  <text x="477" y="344" class="t k">Training design</text><text x="477" y="397" class="t n">5,225</text><text x="598" y="396" class="t b">examples</text><text x="477" y="435" class="t s">Class-aware augmentation</text><text x="477" y="459" class="t s">Source split first • no leakage</text>
+  <rect x="816" y="302" width="340" height="178" rx="8" class="card"/>
+  <text x="849" y="344" class="t k">Measured ML advantage</text><text x="849" y="397" class="t n">88.3%</text><text x="849" y="435" class="t s">Filtered rules 84.4%</text><text x="849" y="459" class="t s">Count-only oracle 52.9%</text>
+  <rect x="1188" y="302" width="340" height="178" rx="8" class="card"/>
+  <text x="1221" y="344" class="t k">Tiny edge deployment</text><text x="1221" y="397" class="t n">204 µs</text><text x="1221" y="435" class="t s">Median full-INT8 inference</text><text x="1221" y="459" class="t s">≈340 B model constants</text>
+
+  <rect x="72" y="522" width="456" height="202" rx="8" fill="#edf6f5"/>
+  <text x="105" y="567" class="t k">Meaningful ML scope</text>
+  <text x="105" y="608" class="t b">Same-count temporal gestures</text>
+  <text x="105" y="640" class="t s">Jump vs dash • shield vs power</text>
+  <text x="105" y="678" class="t b">Five classes, not simple counting</text>
+  <rect x="572" y="522" width="456" height="202" rx="8" fill="#fff3d8"/>
+  <text x="605" y="567" class="t k">Complete application</text>
+  <text x="605" y="608" class="t b">Interactive platform game</text>
+  <text x="605" y="640" class="t s">Enemies • pits • health • coins • powers</text>
+  <text x="605" y="678" class="t b">Live edge actions + session logging</text>
+  <rect x="1072" y="522" width="456" height="202" rx="8" fill="#f2ecf7"/>
+  <text x="1105" y="567" class="t k">Reproducible submission</text>
+  <text x="1105" y="608" class="t b">Public repository</text>
+  <text x="1105" y="640" class="t s">Data • code • models • firmware • game</text>
+  <text x="1105" y="678" class="t b">Benchmarks • tests • CI</text>
+
+  <rect x="72" y="765" width="1456" height="76" rx="8" fill="#147d92"/>
+  <text x="800" y="798" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#fff">Claim: 15-point tier</text>
+  <text x="800" y="826" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e9f7f8">Ambitious scope • working edge deployment • quantitative evaluation • original data • reproducibility</text>
+</svg>

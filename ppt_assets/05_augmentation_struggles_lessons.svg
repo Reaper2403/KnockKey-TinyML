@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#fff"/>
+  <style>.t{font-family:Arial,sans-serif;fill:#172033}.h{font-size:44px;font-weight:700}.sub{font-size:17px;fill:#59667b}.k{font-size:19px;font-weight:700}.b{font-size:16px}.s{font-size:14px;fill:#59667b}.card{fill:#fff;stroke:#d8e0ea;stroke-width:2}.problem{fill:#fff1ed}.fix{fill:#edf6f5}.lesson{fill:#f2ecf7}</style>
+  <text x="72" y="75" class="t h">Augmentation: what failed, what changed, what we learned</text>
+  <text x="72" y="109" class="t sub">Robustness came from preserving gesture meaning, not simply generating more samples</text>
+
+  <text x="105" y="169" class="t k">PROBLEM</text><text x="602" y="169" class="t k">CORRECTION</text><text x="1110" y="169" class="t k">LESSON</text>
+
+  <rect x="72" y="190" width="440" height="124" rx="8" class="problem"/>
+  <text x="105" y="227" class="t k">Counting was enough</text><text x="105" y="258" class="t b">Single vs double knocks did not need ML.</text><text x="105" y="285" class="t s">The original scope was not defensible.</text>
+  <path d="M530 252 H570" stroke="#b6c0cf" stroke-width="4"/><path d="M558 241 L573 252 L558 263" fill="none" stroke="#b6c0cf" stroke-width="4"/>
+  <rect x="590" y="190" width="440" height="124" rx="8" class="fix"/>
+  <text x="623" y="227" class="t k">Use same-count rhythms</text><text x="623" y="258" class="t b">Quick vs slow pairs; even vs long-short triples.</text><text x="623" y="285" class="t s">Ordered gaps now carry the command.</text>
+  <path d="M1048 252 H1088" stroke="#b6c0cf" stroke-width="4"/><path d="M1076 241 L1091 252 L1076 263" fill="none" stroke="#b6c0cf" stroke-width="4"/>
+  <rect x="1108" y="190" width="420" height="124" rx="8" class="lesson"/>
+  <text x="1141" y="227" class="t k">Choose a task that needs learning</text><text x="1141" y="258" class="t b">The model learns temporal boundaries,</text><text x="1141" y="285" class="t b">not event count.</text>
+
+  <rect x="72" y="334" width="440" height="124" rx="8" class="problem"/>
+  <text x="105" y="371" class="t k">Shield became power</text><text x="105" y="402" class="t b">Unconstrained timing jitter changed class identity.</text><text x="105" y="429" class="t s">More synthetic data made the boundary worse.</text>
+  <path d="M530 396 H570" stroke="#b6c0cf" stroke-width="4"/><path d="M558 385 L573 396 L558 407" fill="none" stroke="#b6c0cf" stroke-width="4"/>
+  <rect x="590" y="334" width="440" height="124" rx="8" class="fix"/>
+  <text x="623" y="371" class="t k">Constrain by class semantics</text><text x="623" y="402" class="t b">Sample only class-valid gap ranges.</text><text x="623" y="429" class="t s">Vary performance without changing the label.</text>
+  <path d="M1048 396 H1088" stroke="#b6c0cf" stroke-width="4"/><path d="M1076 385 L1091 396 L1076 407" fill="none" stroke="#b6c0cf" stroke-width="4"/>
+  <rect x="1108" y="334" width="420" height="124" rx="8" class="lesson"/>
+  <text x="1141" y="371" class="t k">Validity beats volume</text><text x="1141" y="402" class="t b">Useful augmentation preserves the</text><text x="1141" y="429" class="t b">gesture's temporal grammar.</text>
+
+  <rect x="72" y="478" width="440" height="124" rx="8" class="problem"/>
+  <text x="105" y="515" class="t k">Clean clips ≠ real gameplay</text><text x="105" y="546" class="t b">Force changes, nuisance peaks and detector errors.</text><text x="105" y="573" class="t s">Fixed windows also contained too much silence.</text>
+  <path d="M530 540 H570" stroke="#b6c0cf" stroke-width="4"/><path d="M558 529 L573 540 L558 551" fill="none" stroke="#b6c0cf" stroke-width="4"/>
+  <rect x="590" y="478" width="440" height="124" rx="8" class="fix"/>
+  <text x="623" y="515" class="t k">Model real variation</text><text x="623" y="546" class="t b">Impact gain + variation + nuisance events.</text><text x="623" y="573" class="t s">Benchmark on noisy continuous streams.</text>
+  <path d="M1048 540 H1088" stroke="#b6c0cf" stroke-width="4"/><path d="M1076 529 L1091 540 L1076 551" fill="none" stroke="#b6c0cf" stroke-width="4"/>
+  <rect x="1108" y="478" width="420" height="124" rx="8" class="lesson"/>
+  <text x="1141" y="515" class="t k">Train for deployment conditions</text><text x="1141" y="546" class="t b">Robustness appears under realistic</text><text x="1141" y="573" class="t b">human and detector variation.</text>
+
+  <rect x="72" y="622" width="440" height="124" rx="8" class="problem"/>
+  <text x="105" y="659" class="t k">Offline results did not match device</text><text x="105" y="690" class="t b">Feature timing and evaluation arithmetic differed.</text><text x="105" y="717" class="t s">A good host score was not enough.</text>
+  <path d="M530 684 H570" stroke="#b6c0cf" stroke-width="4"/><path d="M558 673 L573 684 L558 695" fill="none" stroke="#b6c0cf" stroke-width="4"/>
+  <rect x="590" y="622" width="440" height="124" rx="8" class="fix"/>
+  <text x="623" y="659" class="t k">Enforce deployment parity</text><text x="623" y="690" class="t b">Same features, state timing and INT8 arithmetic.</text><text x="623" y="717" class="t s">Split sources before any augmentation.</text>
+  <path d="M1048 684 H1088" stroke="#b6c0cf" stroke-width="4"/><path d="M1076 673 L1091 684 L1076 695" fill="none" stroke="#b6c0cf" stroke-width="4"/>
+  <rect x="1108" y="622" width="420" height="124" rx="8" class="lesson"/>
+  <text x="1141" y="659" class="t k">Benchmark what is actually flashed</text><text x="1141" y="690" class="t b">The deployed pipeline is the model</text><text x="1141" y="717" class="t b">plus its state machine and quantization.</text>
+
+  <rect x="72" y="784" width="1040" height="64" rx="8" fill="#172033"/>
+  <text x="592" y="810" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">Hybrid system: detect impacts → classify rhythm → apply game action</text>
+  <text x="592" y="835" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#dce4ee">Signal processing + TinyML + state-aware game logic</text>
+  <rect x="1134" y="784" width="394" height="64" rx="8" fill="#fff3d8"/>
+  <text x="1331" y="810" text-anchor="middle" class="t k">Next: more users + surfaces</text>
+  <text x="1331" y="835" text-anchor="middle" class="t s">Current data is mainly one user and table</text>
+</svg>
